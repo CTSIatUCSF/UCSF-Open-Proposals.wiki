@@ -3,3 +3,9 @@ UCSF Open Proposals is a highly customizable platform for online discussion grou
 
  Main advantage of using open proposals approach is in solving several inefficiencies associated with the standard black-box proposal submission process. 
 
+## Summary for Business Users
+UCSF Open Proposals (OP) is an online platform for open innovation, designed for an academic environment and developed by the Clinical and Translational Science Institute (CTSI) at UCSF. The platform was born out of an ongoing need to stimulate and garner innovative ideas from the biomedical research community at UCSF in order to maintain and grow the university’s research infrastructure. From the outset, CTSI recognized that traditional ways of harvesting ideas at a large, distributed organization like UCSF had limitations.  The standard “black-box” proposal submission process with subsequent review by small groups of stakeholders yielded less than ideal results, including. lost opportunities to form teams or connect collaborators, project redundancy, low efficiency and poor communication between project stakeholders. The OP platform changes this approach.  It allows researchers, administrators, students and other academic community members to share and discuss proposals and projects through an open, online forum before submitting them for final review. Comments and suggestions are invited from a broad, multidisciplinary audience, which facilitates:
+•	improvement of proposals 
+•	elimination of redundant proposals
+•	formation of teams around similar proposals
+•	expression of community support
