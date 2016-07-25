@@ -10,3 +10,23 @@ UCSF Open Proposals (OP) is an online platform for open innovation, designed for
 * elimination of redundant proposals
 * formation of teams around similar proposals
 * expression of community support
+
+## UCSF Open Proposals Product Description
+* Academic crowdsourcing “platform” for building and improving ideas, sharing knowledge, strategic planning and online collaboration
+
+### WHO is it for?
+* Initiative owners/managers
+* UCSF community members
+### Distinguishing Features
+* With OP you can setup a standalone online open forum for any innovation/research opportunity or project
+* You can brand it for your initiative/project
+* You can customize information structure, collaboration process (timeline phases and allowed forum interactions in each phase) and access requirements
+* Data is yours which allows for in-depth analytics
+* Forum Content stays online becoming an ever growing knowledge base
+### Use Cases
+* Intramural Funding
+* Strategic Planning / Process Improvements
+* Innovation Contests
+* Team Science (network forums to collaborate on grant proposals or trial design)
+* Community engaged research and care (connect with research participants, patients and others to get input on research directions, experience improvements etc.)
+
