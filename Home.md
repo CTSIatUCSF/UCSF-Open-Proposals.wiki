@@ -17,6 +17,7 @@ UCSF Open Proposals (OP) is an online platform for open innovation, designed for
 ### WHO is it for?
 * Initiative owners/managers
 * UCSF community members
+
 ### Distinguishing Features
 * With OP you can setup a standalone online open forum for any innovation/research opportunity or project
 * You can brand it for your initiative/project
